@@ -703,3 +703,7 @@
     --fs-h3:   27px;
 }
 [data-deck="원인행위_자동화_실습"] .sk .note { font-size: var(--fs-body); }
+
+/* 링크 — 글자색은 그대로, 앰버 점선 밑줄로만 표시 (브라우저 기본 파란색 방지) */
+.sk a { color: inherit; text-decoration: underline dotted var(--tone); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.sk a:hover { color: var(--tone); }
