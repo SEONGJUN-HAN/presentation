@@ -1,0 +1,53 @@
+<div class="sk tone-amber">
+
+  <div class="s-head">
+    <div class="s-head__main">
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> 실습 ②</span>
+      <h2 class="s-title">전북AI에 zip 통째로 올리고 요청하기</h2>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <div class="col">
+      <div class="code-tile-wrapper">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 16px;"><span class="c-comment">; (전북AI에 연락처 검색기 zip을 올리고)</span>
+
+이 파일은 전북교육청 <span class="c-keyword">연락처 검색기</span>
+크롬 확장이다.
+모은 연락처를 <span class="c-keyword">내려받을 수 없어</span> 불편하다.
+
+사이드 패널에 <span class="c-keyword">'엑셀로 내려받기'</span> 버튼을
+추가해 줘.
+- 파일 형식: <span class="c-string">.xlsx</span> (CSV 아님)
+- 열 이름: <span class="c-string">이름 · 부서 · 직위 · 업무 · 전화</span>
+
+<span class="c-string">나머지는 건드리지 마.</span>
+고친 파일만 알려 주고, 어느 폴더에
+덮어쓰면 되는지도 알려 줘.</pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="note">
+        <i class="fa-solid fa-file-excel"></i>&nbsp;
+        <strong>왜 엑셀이어야 하나?</strong><br>
+        현황자료검색은 <code>.hwp .hwpx .xlsx .xlsm .xls</code> 만 읽습니다. <strong>CSV는 못 읽습니다.</strong>
+      </div>
+      <div class="note">
+        <i class="fa-solid fa-table-columns"></i>&nbsp;
+        <strong>왜 열 이름을 정하나?</strong><br>
+        현황자료검색은 <strong class="hl">'이름' 열</strong>을 보고 사람 카드를 만듭니다.
+      </div>
+      <!-- 캡처 자리: 25_jbai_upload.png — 전북AI에 zip을 올리고 요청문을 넣은 화면 -->
+      <div style="flex:1; min-height:120px; border:2px dashed var(--tone); border-radius:var(--r-md); display:flex; align-items:center; justify-content:center; color:var(--text-dim); font-size:var(--fs-sm); text-align:center; padding:var(--sp-3);">
+        📷 캡처 자리 — 전북AI에 zip 올리고 요청한 화면
+      </div>
+    </div>
+
+  </div>
+
+</div>
