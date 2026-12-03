@@ -1,11 +1,17 @@
-<!-- 그림 자리: img/진안교육청_AI업무자동화/02_workflow.png (업무 다섯 단계가 이어지는 길) → 생기면 sk--photo sk--photo-top 로 -->
 <div class="sk tone-amber s02">
 
   <style>
     .s02 .card { justify-content: flex-start; }
     .s02 .card__icon { font-size: 40px; }
-    .s02 .card__title { font-size: 24px; }
-    .s02 .card__body { font-size: 17px; }
+    .s02 .card__title { font-size: 22px; white-space: nowrap; }
+    .s02 .card__body { font-size: 16px; }
+    .s02 .s02-path { display:block; width:100%; height:300px; object-fit:cover; object-position:center 41%; opacity:.9;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 72%, transparent 100%), linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%); -webkit-mask-composite: source-in;
+              mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 72%, transparent 100%), linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%); mask-composite: intersect;
+      margin: -22px 0 -6px; }
+    .s02 .flow > .card .card__icon { display: none; }
+    .s02 .flow { flex: 0 0 auto; }
+    .s02 .flow > .card { padding: 14px 18px; }
   </style>
 
   <div class="s-head">
@@ -19,6 +25,8 @@
     교육지원과든 행정지원과든 맡은 일은 달라도 <strong>일이 흘러가는 길</strong>은 같습니다.<br>
     오늘은 이 다섯 칸에 <strong class="hl">이미 나와 있는 도구</strong>를 하나씩 끼워 봅니다.
   </p>
+
+  <img class="s02-path" src="img/진안교육청_AI업무자동화/02_workflow.png" alt="업무 다섯 칸을 징검돌처럼 건너가는 직원과 로봇">
 
   <div class="flow">
     <div class="card card--plain">

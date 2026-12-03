@@ -1,5 +1,15 @@
-<!-- 그림 자리: img/진안교육청_AI업무자동화/23_before_after.png (패널을 매번 뒤지는 모습 ↔ 검색 한 번에 쪽지까지) → 생기면 sk--photo 계열로 -->
-<div class="sk tone-amber">
+<div class="sk tone-amber s23">
+
+  <style>
+    .s23 .flow > .card { justify-content: flex-start; padding-top: 0; overflow: hidden; }
+    .s23 .s23-pic { height: 215px; margin: 0 calc(-1 * var(--sp-5)) 14px; overflow: hidden; position: relative;
+      -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+              mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+    .s23 .s23-pic img { position: absolute; width: 200%; top: -72px; }
+    .s23 .s23-pic--before img { left: -2%; filter: saturate(.6) brightness(.85); }
+    .s23 .s23-pic--after  img { left: -100%; }
+    .s23 .list li { padding-top: 3px; padding-bottom: 3px; }
+  </style>
 
   <div class="s-head">
     <div class="s-head__main">
@@ -11,6 +21,7 @@
   <div class="flow">
 
     <div class="card card--plain">
+      <div class="s23-pic s23-pic--before"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="서류를 뒤지는 어수선한 책상"></div>
       <p class="card__kicker" style="color:var(--text-dim);">지금까지</p>
       <div class="card__title">🔍 매번 패널에서 찾기</div>
       <ul class="list list--dot">
@@ -24,6 +35,7 @@
     <i class="fa-solid fa-arrow-right flow__arrow"></i>
 
     <div class="card card--pick">
+      <div class="s23-pic s23-pic--after"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="로봇과 함께 쪽지를 날려 보내는 정돈된 책상"></div>
       <p class="card__kicker">이제</p>
       <div class="card__title">📇 내 현황 검색에 넣고 쪽지까지</div>
       <ul class="list list--dot">
