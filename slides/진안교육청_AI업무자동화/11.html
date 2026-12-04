@@ -2,36 +2,45 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-trophy"></i> 도전 과제</span>
-      <h2 class="s-title">내 양식을 넣어 쓰면</h2>
+      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ③ 실습 · 10분</span>
+      <h2 class="s-title">공문 만들기 그대로 써 보기 — 메모에서 HWPX까지</h2>
     </div>
+    <span class="s-pill">고치지 않고, 들어 있는 유형 그대로</span>
   </div>
 
   <div class="cols">
 
     <div class="col">
-      <div class="card card--pick">
-        <p class="card__kicker">사례</p>
-        <div class="card__title">🏛 도교육청 보고서 양식을 추가</div>
-        <p class="card__body">
-          도교육청이 실제로 게시한 보고서를 견본으로 삼아
-          <strong>글꼴 · 들여쓰기 · 기호 순서</strong>를 맞춘 양식을 하나 더 넣어 씁니다.
-        </p>
-        <p class="card__end">메모만 주면 <strong class="hl">그 양식대로</strong> 한글 파일이 나옵니다.</p>
+      <ol class="list list--num list--spread">
+        <li>받은 <strong>공문 만들기 HTML</strong>을 더블클릭해서 엽니다</li>
+        <li>유형 카드에서 <strong>계획서</strong>(또는 개조식 보고서)를 고릅니다</li>
+        <li><strong>프롬프트 복사</strong> &rarr; 전북AI 새 채팅에 붙여넣고, 그 아래에 <strong>메모</strong>를 적어 보냅니다</li>
+        <li>AI 답을 복사해 붙여넣고 <strong>HWPX 만들기</strong> &rarr; 한글에서 열어 봅니다</li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-rotate"></i>&nbsp;
+        마음에 안 들면 전북AI에 <strong>되묻고</strong> 다시 붙여넣습니다. 예: "추진 일정을 표로 바꿔 줘", "한 장으로 줄여 줘"
+      </div>
+      <div class="note">
+        <i class="fa-solid fa-triangle-exclamation"></i>&nbsp;
+        이름 · 연락처는 <strong>○○</strong>로. 한글에서 그 칸만 채웁니다.
       </div>
     </div>
 
     <div class="col">
-      <div class="s-h3">전북AI로 직접 해 보기</div>
-      <ul class="list list--icon">
-        <li><i class="fa-solid fa-file-code"></i> <strong>공문 만들기 HTML</strong>(파일 하나)과 <strong>내 보고서 견본</strong>을 전북AI에 올립니다</li>
-        <li><i class="fa-solid fa-comment-dots"></i> "이 견본 <strong>양식도 선택할 수 있게</strong> 추가해줘"라고 요청합니다</li>
-        <li><i class="fa-solid fa-gauge-high"></i> 모델은 <strong>성능 좋은 것</strong>으로 고르세요 &mdash; HTML 하나라 전북AI로 충분합니다</li>
-      </ul>
-      <div class="note">
-        <i class="fa-solid fa-hand-point-right"></i>&nbsp;
-        한 번에 안 되면 모델을 바꾸거나 요청을 나눠 다시. 막히면 <strong>da.gd/hsj_board</strong> 대화방에 질문하세요.
+      <p class="s-h3">메모가 없으면 이걸로 (예시 · 복사)</p>
+      <div class="code-tile-wrapper">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 16px; white-space: pre-wrap;">겨울방학 관내 초등 돌봄교실 운영 점검 계획
+- 1월 둘째 주~셋째 주, 관내 초등학교 ○개교 방문
+- 점검 내용: 안전관리, 급·간식, 프로그램 운영
+- 점검반은 2인 1조, 교육지원과 ○○○ 외
+- 점검 결과는 1월 말까지 정리해 학교에 안내
+- 우수 사례는 2월 담당자 협의회 때 공유</pre>
+        </div>
       </div>
+      <p class="tag">내 업무 메모가 있으면 그걸로 해 보는 게 가장 좋습니다</p>
     </div>
 
   </div>
