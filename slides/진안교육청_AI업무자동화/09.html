@@ -3,8 +3,10 @@
   <style>
     .s09 .flow { flex: 1; align-items: stretch; }
     .s09 .flow > .card { flex: 1; }
-    .s09 .photo-ph { border: 2px dashed var(--tone); border-radius: var(--r-md); padding: 10px;
-                     text-align: center; color: var(--text-dim); font-size: var(--fs-xs); margin-top: auto; }
+    .s09 .flow > .card--pick { flex: 1.6; }
+    .s09 .s09-shot { display: block; width: 100%; min-height: 0; flex: 1 1 0; object-fit: contain; object-position: center bottom;
+                     margin-top: 8px; }
+    .s09 .s09-cap { font-size: var(--fs-xs); color: var(--text-dim); text-align: center; margin: 4px 0 0; }
   </style>
 
   <div class="s-head">
@@ -33,12 +35,9 @@
     <div class="card card--pick">
       <p class="card__kicker">같은 출발점에서, 내 방식으로</p>
       <div class="card__title">📺 행정실 업무달력</div>
-      <ul class="list list--dot">
-        <li>복무 · 일정을 <strong>구글 캘린더</strong>로 연동</li>
-        <li>행정실 <strong>TV에 상시</strong> 띄워 두기</li>
-        <li>직원들이 구독해 <strong>휴대폰에서도</strong> 조회</li>
-      </ul>
-      <div class="photo-ph">사진: 행정실 TV에 띄운 업무달력</div>
+      <p class="card__body">복무 · 일정을 <strong>구글 캘린더</strong>로 연동 &rarr; 행정실 <strong>TV에 상시</strong> &rarr; 직원은 <strong>휴대폰</strong>으로 구독</p>
+      <img class="s09-shot" src="img/진안교육청_AI업무자동화/09_kiosk.jpg" alt="행정실 TV에 띄운 업무달력 (이름·복무는 흐리게)">
+      <p class="s09-cap">📺 행정실 TV 화면 &nbsp;·&nbsp; <strong>시연:</strong> 노트북에서 실제로 띄워 보기</p>
     </div>
 
   </div>
