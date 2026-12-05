@@ -1,55 +1,75 @@
-<div class="sk sk--photo tone-amber" style="--photo-dim: .3;">
-  <img class="sk-bg" src="img/AI업무자동화/33_handover.png" alt="">
+<div class="sk tone-amber">
+
+  <!-- 고리 그림 — 이 장에서만 쓰는 모양이라 여기에 둡니다 -->
+  <style>
+    .lp-rows { display: flex; flex-direction: column; gap: 4px; }
+    .lp-row { display: flex; align-items: center; gap: 10px; font-size: var(--fs-sm);
+              background: var(--bg-secondary); border: 1px solid var(--border);
+              border-radius: 8px; padding: 3px 12px; color: var(--text-main); }
+    .lp-who { flex: none; min-width: 40px; text-align: center; font-size: var(--fs-xs); font-weight: 700;
+              border-radius: 99px; padding: 1px 8px; border: 1px solid var(--text-dim); color: var(--text-dim); }
+    .lp-who--ai { background: var(--tone); border-color: var(--tone); color: var(--bg-primary); }
+    .lp-loop { border: 2px dashed var(--text-dim); border-radius: 12px; padding: 6px 10px 8px; }
+    .lp-loop--ai { border-color: var(--tone); }
+    .lp-loop__label { font-size: var(--fs-xs); font-weight: 700; color: var(--text-dim); margin: 0 0 4px 4px; }
+    .lp-loop--ai .lp-loop__label { color: var(--tone); }
+  </style>
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-robot"></i> 같이 해보기</span>
-      <h2 class="s-title">안티그래비티 시작 — 폴더를 열고, 인수인계서부터</h2>
+      <span class="s-badge"><i class="fa-solid fa-lightbulb"></i> 개념</span>
+      <h2 class="s-title">채팅 AI vs 코딩 에이전트 — 누가 고리를 도느냐</h2>
     </div>
   </div>
 
   <p class="lead">
-    새로 온 직원에게 업무 인수인계서를 주듯, AI에게도 <code>AGENTS.md</code> 를 줍니다.<br>
-    그래서 모든 요청은 <strong class="hl">"AGENTS.md 읽고,"</strong> 로 시작합니다.
+    2교시 전북AI에서는 파일을 받아 <strong>내가</strong> 덮어쓰고, 새로고침하고, 확인했습니다.<br>
+    코딩 에이전트는 <strong class="hl">내 PC에서 직접 실행해 보고, 스스로 고칩니다.</strong>
   </p>
 
   <div class="cols">
 
-    <div class="col">
-      <ol class="list list--num">
-        <li>안티그래비티 실행 &rarr; <strong>구글 계정</strong> 로그인</li>
-        <li><strong>Open Folder</strong> &rarr; 설치 꾸러미의 <code>런처</code> 폴더</li>
-        <li>명령 실행은 <strong>나에게 확인받도록</strong> 설정</li>
-        <li>오른쪽 질문 붙여넣기 &rarr; 대답 읽어 보기</li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-rotate"></i>&nbsp;
-        AI가 고친 뒤에는 항상 트레이 <strong>H 아이콘 우클릭 &rarr; 스크립트 재시작</strong>.
-      </div>
-    </div>
-
-    <div class="col">
-      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
-        <button class="copy-btn" onclick="copyCode(this)">코드 복사</button>
-        <div class="code-tile">
-<pre style="font-size: 17px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
-
-<span class="c-keyword">AGENTS.md 읽고,</span>
-이 폴더가 뭐 하는 건지,
-내가 바꿀 수 있는 게 뭔지
-쉬운 말로 알려줘.</pre>
+    <div class="card card--plain">
+      <p class="card__kicker" style="color:var(--text-dim);">💬 채팅 AI · 2교시 전북AI</p>
+      <div class="lp-loop">
+        <p class="lp-loop__label"><i class="fa-solid fa-rotate-left"></i>&nbsp; 될 때까지 <strong>사람이</strong> 반복</p>
+        <div class="lp-rows">
+          <div class="lp-row"><span class="lp-who">나</span> 요청하기</div>
+          <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 고친 파일 주기</div>
+          <div class="lp-row"><span class="lp-who">나</span> 덮어쓰고 실행하기</div>
+          <div class="lp-row"><span class="lp-who">나</span> 오류 복사해서 다시 요청</div>
         </div>
       </div>
-      <div class="card card--plain">
-        <div class="card__title">📋 AGENTS.md 에 적어 둔 것</div>
-        <ul class="list list--dot">
-          <li>버튼 · 단축키 · 상용구는 <strong>내설정.ahk 에만</strong></li>
-          <li>같은 단축키가 있는지 <strong>먼저 검색</strong></li>
-          <li>고친 뒤 <strong>문법 검사</strong>, 바꾼 곳을 쉬운 말로 보고</li>
-        </ul>
-      </div>
+      <p class="card__end">
+        실행과 확인은 <strong>내 손으로.</strong>
+      </p>
     </div>
 
+    <div class="card card--pick">
+      <p class="card__kicker">🤖 코딩 에이전트 · 3교시 안티그래비티</p>
+      <div class="lp-rows">
+        <div class="lp-row"><span class="lp-who">나</span> 한 번 요청하기</div>
+        <div class="lp-loop lp-loop--ai">
+          <p class="lp-loop__label"><i class="fa-solid fa-rotate-right"></i>&nbsp; 될 때까지 <strong>AI가</strong> 반복</p>
+          <div class="lp-rows">
+            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 파일 열어 코드 고치기</div>
+            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 내 PC에서 실행하기</div>
+            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 결과 · 오류 보고 판단</div>
+          </div>
+        </div>
+        <div class="lp-row"><span class="lp-who">나</span> 결과 확인하기</div>
+      </div>
+      <p class="card__end">
+        나는 <strong>말하고, 결과만 확인.</strong>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <i class="fa-solid fa-plug"></i>&nbsp;
+    AI가 직접 돌려 보려면 <strong>내 PC에 실행기가 있어야</strong> 합니다. 그래서 2교시에 오토핫키 · 파이썬 · 노드를 함께 깔았습니다.<br>
+    안티그래비티가 안 되는 PC는 <strong>2교시처럼 전북AI</strong>로 해도 됩니다.
   </div>
 
 </div>

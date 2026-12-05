@@ -2,57 +2,49 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-rotate"></i> 실습 ③</span>
-      <h2 class="s-title">받은 파일 덮어쓰기 → 확장 새로고침 → 내려받기</h2>
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> 실습 ②</span>
+      <h2 class="s-title">전북AI에 zip 통째로 올리고 요청하기</h2>
     </div>
   </div>
 
-  <div class="steps">
+  <div class="cols">
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">1</div>
-        <div class="step__line"></div>
-      </div>
-      <div class="step__body">
-      <div class="step__title">덮어쓰기</div>
-      <p class="step__desc">전북AI가 준 파일을 <strong class="hl">실습 ①에서 압축 푼 그 폴더</strong>에 같은 이름으로 덮어씁니다. 받은 게 zip이면 풀어서 안의 파일을.</p>
+    <div class="col">
+      <div class="code-tile-wrapper">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 16px;"><span class="c-comment">; (전북AI에 연락처 검색기 zip을 올리고)</span>
+
+이 파일은 전북교육청 <span class="c-keyword">연락처 검색기</span>
+크롬 확장이다.
+모은 연락처를 <span class="c-keyword">내려받을 수 없어</span> 불편하다.
+
+사이드 패널에 <span class="c-keyword">'엑셀로 내려받기'</span> 버튼을
+추가해 줘.
+- 파일 형식: <span class="c-string">.xlsx</span> (CSV 아님)
+- 열 이름: <span class="c-string">이름 · 부서 · 직위 · 업무 · 전화</span>
+
+<span class="c-string">나머지는 건드리지 마.</span>
+고친 파일만 알려 주고, 어느 폴더에
+덮어쓰면 되는지도 알려 줘.</pre>
+        </div>
       </div>
     </div>
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">2</div>
-        <div class="step__line"></div>
+    <div class="col">
+      <div class="note">
+        <i class="fa-solid fa-file-excel"></i>&nbsp;
+        <strong>왜 엑셀이어야 하나?</strong><br>
+        현황자료검색은 <code>.hwp .hwpx .xlsx .xlsm .xls</code> 만 읽습니다. <strong>CSV는 못 읽습니다.</strong>
       </div>
-      <div class="step__body">
-      <div class="step__title">확장 새로고침</div>
-      <p class="step__desc"><code>chrome://extensions</code> &rarr; 연락처 검색기 카드의 <strong>↻ 새로고침</strong>. 사이드 패널도 닫았다 다시 엽니다.</p>
+      <div class="note">
+        <i class="fa-solid fa-table-columns"></i>&nbsp;
+        <strong>왜 열 이름을 정하나?</strong><br>
+        현황자료검색은 <strong class="hl">'이름' 열</strong>을 보고 사람 카드를 만듭니다.
       </div>
+      <img src="img/진안교육청_AI업무자동화/25_jbai_upload.png" alt="전북AI 새 채팅 — 연락처 검색기 zip을 첨부하고 요청문을 입력한 화면" style="display:block; width:100%; height:auto; border-radius:var(--r-md); border:1px solid var(--border);">
     </div>
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">3</div>
-        <div class="step__line"></div>
-      </div>
-      <div class="step__body">
-      <div class="step__title">내려받기</div>
-      <p class="step__desc">새로 생긴 <strong>엑셀로 내려받기</strong> &rarr; 받은 <code>.xlsx</code>를 열어 <strong>열 이름</strong>이 맞는지 확인.</p>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="cols" style="flex:0 0 auto; align-items:start; margin-top:auto;">
-    <div class="note">
-      <i class="fa-solid fa-triangle-exclamation"></i>&nbsp;
-      버튼이 안 보이면 &rarr; <strong>다른 폴더에 덮어쓴 것</strong>이 가장 흔한 원인입니다.
-    </div>
-    <div class="note">
-      <i class="fa-solid fa-user-lock"></i>&nbsp;
-      받은 엑셀은 <strong>실제 개인정보</strong>입니다. AI 채팅에 붙이지 말고, 화면 공유 때 조심.
-    </div>
   </div>
 
 </div>

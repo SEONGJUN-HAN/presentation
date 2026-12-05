@@ -2,35 +2,47 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-scale-balanced"></i> ④ 비교</span>
-      <h2 class="s-title">그래서 무엇이 다른가</h2>
+      <span class="s-badge"><i class="fa-solid fa-file-code"></i> ④ HTML 파일 · 시연</span>
+      <h2 class="s-title">공문 만들기 — 메모 몇 줄에서 한글 파일까지</h2>
     </div>
   </div>
 
-  <table class="tbl--key">
-    <thead><tr><th style="width:16%;"></th><th>🧑‍💼 선배에게 묻기<br><span class="dim" style="font-weight:400;">그냥 AI 채팅</span></th><th>📚 책을 주며 묻기<br><span class="dim" style="font-weight:400;">노트북LM (서비서)</span></th><th>🔌 도서관에서 묻기<br><span class="dim" style="font-weight:400;">MCP 지침 서버</span></th></tr></thead>
-    <tbody>
-      <tr><td>자료</td><td>따로 없음 (배운 것 · 웹 검색)</td><td>내가 골라 올림 · 개수 상한</td><td>서버가 누리집에서 모아 둠</td></tr>
-      <tr><td>찾는 범위</td><td>배운 것 + 검색되는 웹</td><td>내가 올린 문서만</td><td>모아 둔 지침에서 필요한 쪽만</td></tr>
-      <tr class="highlight"><td>새 지침</td><td>배운 때에 멈춤 · 검색은 운</td><td>다시 올려야 바뀜</td><td>서버가 새로 모으면 바로</td></tr>
-      <tr><td>근거</td><td>거의 없음 · 쪽수를 지어내기도</td><td>원문 인용</td><td>지침명 · 쪽 · 링크</td></tr>
-      <tr><td>쓰는 곳</td><td>아무 AI 채팅</td><td>노트북LM 화면 안</td><td><strong>전북AI</strong>(챗봇 · 데이터 연동) · Claude 등</td></tr>
-    </tbody>
-  </table>
+  <p class="lead">
+    두서없는 메모를 AI가 정리하고, <strong class="hl">한글 공문서(.hwpx)</strong>로 바로 내려받습니다.<br>
+    기안문 · 개조식 보고서 · 한 장 보고서 · 계획서 · 회의록을 만듭니다.
+  </p>
 
-  <div class="cols cols--3" style="flex:0 0 auto; align-items:start; margin-top:auto;">
-    <div class="note">
-      <i class="fa-solid fa-comment"></i>&nbsp;
-      <strong>문장 다듬기 · 아이디어</strong>는 그냥 물어도 됩니다. 기준 · 숫자는 근거가 붙는 쪽으로.
+  <div class="cols">
+
+    <div class="col">
+      <div class="s-h3">사용법 (HTML 파일 하나)</div>
+      <ol class="list list--num list--spread">
+        <li>게시판 <a href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000683&amp;menuCd=DOM_000000106011002002&amp;dataSid=1187526" target="_blank"><strong>공문 만들기</strong> 글</a>에서 ZIP 받기</li>
+        <li>압축을 풀고 HTML을 <strong>더블클릭</strong> (크롬 · 엣지)</li>
+        <li><strong>프롬프트 복사</strong> &rarr; <strong>전북AI</strong>에 붙여넣고 메모 적기</li>
+        <li>AI 답변을 붙여넣고 <strong>HWPX 만들기</strong></li>
+      </ol>
     </div>
-    <div class="note">
-      <i class="fa-solid fa-user"></i>&nbsp;
-      <strong>지금 바로</strong> &rarr; 노트북LM.<br>내 업무 지침 몇 개만 올려도 충분합니다.
+
+    <div class="col">
+      <div class="note">
+        <i class="fa-solid fa-lock"></i>&nbsp;
+        <strong>설치 없음 · 서버 전송 없음.</strong><br>
+        변환은 내 PC 안에서만 하고, 업무망에서도 열립니다.
+      </div>
+      <div class="note">
+        <i class="fa-solid fa-triangle-exclamation"></i>&nbsp;
+        이름 · 연락처 · 주민번호는 AI에 넣지 말고 <strong>○○</strong>로 두세요.<br>
+        완성 후 한글에서 <strong>○○ 칸만 채우면</strong> 끝납니다.
+      </div>
+      <div class="card card--pick">
+        <p class="card__body">
+          문서를 만드는 엔진은 공무원이 공개한 오픈소스 <strong>kordoc</strong>.<br>
+          그걸 <strong class="hl">브라우저 하나로 묶은 것</strong>이 이 도구입니다.
+        </p>
+      </div>
     </div>
-    <div class="note">
-      <i class="fa-solid fa-building"></i>&nbsp;
-      <strong>여럿이 오래</strong> &rarr; MCP.<br>모두 같은 최신 지침을 봅니다.
-    </div>
+
   </div>
 
 </div>
