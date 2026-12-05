@@ -2,28 +2,47 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-id-card-clip"></i> 실습 ④</span>
-      <h2 class="s-title">현황자료검색에 끌어다 놓고 "급식 담당" 찾기</h2>
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> 실습 ②</span>
+      <h2 class="s-title">전북AI에 zip 통째로 올리고 요청하기</h2>
     </div>
   </div>
 
   <div class="cols">
 
     <div class="col">
-      <ol class="list list--num list--spread">
-        <li>런처에서 <strong>현황자료검색</strong> 열기</li>
-        <li>내려받은 엑셀을 창에 <strong>끌어다 놓기</strong> &rarr; 자동으로 정리 · 색인</li>
-        <li>검색창에 <code>급식 담당</code></li>
-        <li>사람 <strong>카드</strong>에 부서 · 업무 · 전화가 모여 뜨는지 확인</li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-window-minimize"></i>&nbsp;
-        창 <strong>X는 숨기기</strong>입니다 &mdash; 다시 열면 바로 뜹니다. 완전히 끄려면 위쪽 <strong>⏻ 끄기</strong>.
+      <div class="code-tile-wrapper">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 16px;"><span class="c-comment">; (전북AI에 연락처 검색기 zip을 올리고)</span>
+
+이 파일은 전북교육청 <span class="c-keyword">연락처 검색기</span>
+크롬 확장이다.
+모은 연락처를 <span class="c-keyword">내려받을 수 없어</span> 불편하다.
+
+사이드 패널에 <span class="c-keyword">'엑셀로 내려받기'</span> 버튼을
+추가해 줘.
+- 파일 형식: <span class="c-string">.xlsx</span> (CSV 아님)
+- 열 이름: <span class="c-string">이름 · 부서 · 직위 · 업무 · 전화</span>
+
+<span class="c-string">나머지는 건드리지 마.</span>
+고친 파일만 알려 주고, 어느 폴더에
+덮어쓰면 되는지도 알려 줘.</pre>
+        </div>
       </div>
     </div>
 
     <div class="col">
-      <img src="img/진안교육청_AI업무자동화/27_hyunhwang_card.png" alt="현황자료검색 강의용(가짜 자료) — 이름 검색 결과와 사람 카드" style="display:block; width:100%; height:auto; border-radius:var(--r-md); border:1px solid var(--border);">
+      <div class="note">
+        <i class="fa-solid fa-file-excel"></i>&nbsp;
+        <strong>왜 엑셀이어야 하나?</strong><br>
+        현황자료검색은 <code>.hwp .hwpx .xlsx .xlsm .xls</code> 만 읽습니다. <strong>CSV는 못 읽습니다.</strong>
+      </div>
+      <div class="note">
+        <i class="fa-solid fa-table-columns"></i>&nbsp;
+        <strong>왜 열 이름을 정하나?</strong><br>
+        현황자료검색은 <strong class="hl">'이름' 열</strong>을 보고 사람 카드를 만듭니다.
+      </div>
+      <img src="img/진안교육청_AI업무자동화/25_jbai_upload.png" alt="전북AI 새 채팅 — 연락처 검색기 zip을 첨부하고 요청문을 입력한 화면" style="display:block; width:100%; height:auto; border-radius:var(--r-md); border:1px solid var(--border);">
     </div>
 
   </div>

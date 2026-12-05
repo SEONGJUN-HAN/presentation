@@ -2,47 +2,30 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-robot"></i> 실습 ②</span>
-      <h2 class="s-title">전북AI에 zip 통째로 올리고 요청하기</h2>
+      <span class="s-badge"><i class="fa-solid fa-hand-pointer"></i> 실습 ①</span>
+      <h2 class="s-title">확장 설치하고 우리 지원청 연락처 모으기</h2>
     </div>
   </div>
 
-  <div class="cols">
+  <div class="cols cols--right">
 
     <div class="col">
-      <div class="code-tile-wrapper">
-        <button class="copy-btn" onclick="copyCode(this)">복사</button>
-        <div class="code-tile">
-<pre style="font-size: 16px;"><span class="c-comment">; (전북AI에 연락처 검색기 zip을 올리고)</span>
-
-이 파일은 전북교육청 <span class="c-keyword">연락처 검색기</span>
-크롬 확장이다.
-모은 연락처를 <span class="c-keyword">내려받을 수 없어</span> 불편하다.
-
-사이드 패널에 <span class="c-keyword">'엑셀로 내려받기'</span> 버튼을
-추가해 줘.
-- 파일 형식: <span class="c-string">.xlsx</span> (CSV 아님)
-- 열 이름: <span class="c-string">이름 · 부서 · 직위 · 업무 · 전화</span>
-
-<span class="c-string">나머지는 건드리지 마.</span>
-고친 파일만 알려 주고, 어느 폴더에
-덮어쓰면 되는지도 알려 줘.</pre>
-        </div>
-      </div>
+      <ol class="list list--num list--spread">
+        <li><code>실습\</code> 폴더의 연락처 검색기 zip을 <strong>압축 풀기</strong></li>
+        <li>크롬 주소창에 <code>chrome://extensions</code> (엣지는 <code>edge://extensions</code>)</li>
+        <li>오른쪽 위 <strong>개발자 모드</strong> 켜기</li>
+        <li><strong>압축해제된 확장 프로그램을 로드</strong> &rarr; 푼 폴더 선택</li>
+        <li><strong>교직원 인증서</strong>로 누리집 로그인 &rarr; 사이드 패널에서 <strong>진안교육지원청</strong> 모으기 (2~3분)</li>
+      </ol>
     </div>
 
     <div class="col">
+      <img src="img/진안교육청_AI업무자동화/24_extensions.png" alt="크롬 확장 프로그램 화면 — ③ 개발자 모드 켜기, ④ 압축해제된 확장 프로그램 로드" style="display:block; width:100%; height:auto; object-fit:contain; border-radius:var(--r-md); border:1px solid var(--border);">
+      <p class="tag">③ 개발자 모드 · ④ 압축해제된 확장 프로그램 로드 (엣지는 글자만 조금 다름)</p>
       <div class="note">
-        <i class="fa-solid fa-file-excel"></i>&nbsp;
-        <strong>왜 엑셀이어야 하나?</strong><br>
-        현황자료검색은 <code>.hwp .hwpx .xlsx .xlsm .xls</code> 만 읽습니다. <strong>CSV는 못 읽습니다.</strong>
+        <i class="fa-solid fa-folder-open"></i>&nbsp;
+        푼 폴더 위치를 <strong>기억하세요.</strong> 실습 ③에서 <strong>이 폴더에 덮어씁니다.</strong>
       </div>
-      <div class="note">
-        <i class="fa-solid fa-table-columns"></i>&nbsp;
-        <strong>왜 열 이름을 정하나?</strong><br>
-        현황자료검색은 <strong class="hl">'이름' 열</strong>을 보고 사람 카드를 만듭니다.
-      </div>
-      <img src="img/진안교육청_AI업무자동화/25_jbai_upload.png" alt="전북AI 새 채팅 — 연락처 검색기 zip을 첨부하고 요청문을 입력한 화면" style="display:block; width:100%; height:auto; border-radius:var(--r-md); border:1px solid var(--border);">
     </div>
 
   </div>

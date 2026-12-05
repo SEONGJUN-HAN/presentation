@@ -1,41 +1,48 @@
-<div class="sk tone-amber">
+<div class="sk tone-amber s22">
+
+  <style>
+    .s22 .vs { display: flex; align-items: stretch; gap: var(--sp-4); flex: 1; }
+    .s22 .vs > .card { flex: 1; }
+    .s22 .vs__mid { align-self: center; font-size: var(--fs-lg); font-weight: 800; color: var(--text-dim); }
+    .s22 .card__title { font-size: 34px; }
+    .s22 .lp-rows { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
+    .s22 .lp-row { font-size: 24px; line-height: 1.45; background: var(--bg-secondary); border: 1px solid var(--border);
+                   border-radius: 8px; padding: 20px 18px; color: var(--text-main); }
+  </style>
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-hourglass-half"></i> 설치 도는 동안</span>
-      <h2 class="s-title">무엇이 깔리나 — 왜 안티그래비티만으로는 안 되나</h2>
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> 설치 도는 동안</span>
+      <h2 class="s-title">웹 채팅 vs 코딩 에이전트</h2>
     </div>
   </div>
 
-  <div class="cols">
-    <div class="card card--plain">
-      <p class="card__kicker">AutoHotkey v2</p>
-      <div class="card__title">⌨ 오토핫키</div>
-      <p class="card__body">키보드 · 마우스를 대신 누릅니다. <strong>런처 · 메신저도우미 · 쪽지 연동</strong>이 이걸로 돕니다.</p>
-    </div>
-    <div class="card card--plain">
-      <p class="card__kicker">Python 3.12</p>
-      <div class="card__title">🐍 파이썬</div>
-      <p class="card__body">표 · 문서를 읽고 정리합니다. <strong>현황자료검색</strong>이 파이썬 프로그램입니다.</p>
-    </div>
-  </div>
+  <div class="vs">
 
-  <div class="cols">
     <div class="card card--plain">
-      <p class="card__kicker">Node.js LTS</p>
-      <div class="card__title">🟩 노드</div>
-      <p class="card__body">HTML · 자바스크립트 도구를 <strong>AI가 직접 돌려 보는</strong> 데 씁니다.</p>
+      <div class="card__title">💬 웹 채팅</div>
+      <p class="card__body">전북AI · ChatGPT · Gemini · Claude 화면</p>
+      <div class="lp-rows">
+        <div class="lp-row"><span>질문하면 <strong>답(코드)을 글로</strong> 준다</span></div>
+        <div class="lp-row"><span>파일은 <strong>내가 올리고</strong>, 고친 것은 <strong>내가 복사해 덮어쓴다</strong></span></div>
+        <div class="lp-row"><span>실행 · 오류 확인도 <strong>내 손</strong></span></div>
+        <div class="lp-row"><span>파일이 여럿이면 <strong>번거롭다</strong></span></div>
+      </div>
     </div>
+
+    <div class="vs__mid">vs</div>
+
     <div class="card card--pick">
-      <p class="card__kicker">3교시</p>
-      <div class="card__title">🤖 안티그래비티</div>
-      <p class="card__body">내 PC 파일을 <strong>직접 열어 고치고 실행해 보는</strong> 코딩 에이전트.</p>
+      <div class="card__title">🤖 코딩 에이전트</div>
+      <p class="card__body">내 PC에서 돌아가는 AI 일꾼</p>
+      <div class="lp-rows">
+        <div class="lp-row"><span>내 <strong>폴더를 열어 파일을 직접 읽는다</strong></span></div>
+        <div class="lp-row"><span>직접 <strong>고치고 실행해 본다</strong></span></div>
+        <div class="lp-row"><span>오류가 나면 <strong>스스로 보고 다시 고친다</strong></span></div>
+        <div class="lp-row"><span>나는 <strong>말하고, 결과만 확인</strong></span></div>
+      </div>
     </div>
-  </div>
 
-  <div class="note">
-    <i class="fa-solid fa-plug"></i>&nbsp;
-    안티그래비티만 깔면 <strong>고쳐 놓고 돌려 볼 실행기가 없습니다.</strong> 그래서 셋을 함께 깝니다.
   </div>
 
 </div>

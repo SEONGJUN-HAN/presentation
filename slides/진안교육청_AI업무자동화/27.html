@@ -1,58 +1,56 @@
-<div class="sk tone-amber">
+<div class="sk tone-amber s23">
+
+  <style>
+    .s23 .flow > .card { justify-content: flex-start; padding-top: 0; overflow: hidden; }
+    .s23 .s23-pic { height: 215px; margin: 0 calc(-1 * var(--sp-5)) 14px; overflow: hidden; position: relative;
+      -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+              mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+    .s23 .s23-pic img { position: absolute; width: 200%; top: -72px; }
+    .s23 .s23-pic--before img { left: -2%; filter: saturate(.6) brightness(.85); }
+    .s23 .s23-pic--after  img { left: -100%; }
+    .s23 .list li { padding-top: 3px; padding-bottom: 3px; }
+  </style>
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-rotate"></i> 실습 ③</span>
-      <h2 class="s-title">받은 파일 덮어쓰기 → 확장 새로고침 → 내려받기</h2>
+      <span class="s-badge"><i class="fa-solid fa-arrows-left-right"></i> 기존 → 이제</span>
+      <h2 class="s-title">고치고 나면 무엇이 달라지나</h2>
     </div>
   </div>
 
-  <div class="steps">
+  <div class="flow">
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">1</div>
-        <div class="step__line"></div>
-      </div>
-      <div class="step__body">
-      <div class="step__title">덮어쓰기</div>
-      <p class="step__desc">전북AI가 준 파일을 <strong class="hl">실습 ①에서 압축 푼 그 폴더</strong>에 같은 이름으로 덮어씁니다. 받은 게 zip이면 풀어서 안의 파일을.</p>
-      </div>
+    <div class="card card--plain">
+      <div class="s23-pic s23-pic--before"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="서류를 뒤지는 어수선한 책상"></div>
+      <p class="card__kicker" style="color:var(--text-dim);">지금까지</p>
+      <div class="card__title">🔍 매번 패널에서 찾기</div>
+      <ul class="list list--dot">
+        <li>브라우저 열고 사이드 패널 열고</li>
+        <li>이름 · 업무로 찾아서</li>
+        <li>번호를 보고 <strong>메신저에서 다시 검색</strong></li>
+        <li>내 업무 자료와는 <strong>따로 논다</strong></li>
+      </ul>
     </div>
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">2</div>
-        <div class="step__line"></div>
-      </div>
-      <div class="step__body">
-      <div class="step__title">확장 새로고침</div>
-      <p class="step__desc"><code>chrome://extensions</code> &rarr; 연락처 검색기 카드의 <strong>↻ 새로고침</strong>. 사이드 패널도 닫았다 다시 엽니다.</p>
-      </div>
-    </div>
+    <i class="fa-solid fa-arrow-right flow__arrow"></i>
 
-    <div class="step">
-      <div class="step__rail">
-        <div class="step__num">3</div>
-        <div class="step__line"></div>
-      </div>
-      <div class="step__body">
-      <div class="step__title">내려받기</div>
-      <p class="step__desc">새로 생긴 <strong>엑셀로 내려받기</strong> &rarr; 받은 <code>.xlsx</code>를 열어 <strong>열 이름</strong>이 맞는지 확인.</p>
-      </div>
+    <div class="card card--pick">
+      <div class="s23-pic s23-pic--after"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="로봇과 함께 쪽지를 날려 보내는 정돈된 책상"></div>
+      <p class="card__kicker">이제</p>
+      <div class="card__title">📇 내 현황 검색에 넣고 쪽지까지</div>
+      <ul class="list list--dot">
+        <li>연락처를 <strong>엑셀로 내려받아</strong></li>
+        <li>현황자료검색에 <strong>끌어다 놓으면</strong></li>
+        <li>"급식 담당" 검색 &rarr; <strong>사람 카드</strong></li>
+        <li>카드의 ✉️ 한 번에 <strong class="hl">쪽지창</strong></li>
+      </ul>
     </div>
 
   </div>
 
-  <div class="cols" style="flex:0 0 auto; align-items:start; margin-top:auto;">
-    <div class="note">
-      <i class="fa-solid fa-triangle-exclamation"></i>&nbsp;
-      버튼이 안 보이면 &rarr; <strong>다른 폴더에 덮어쓴 것</strong>이 가장 흔한 원인입니다.
-    </div>
-    <div class="note">
-      <i class="fa-solid fa-user-lock"></i>&nbsp;
-      받은 엑셀은 <strong>실제 개인정보</strong>입니다. AI 채팅에 붙이지 말고, 화면 공유 때 조심.
-    </div>
+  <div class="note">
+    <i class="fa-solid fa-link"></i>&nbsp;
+    도구 셋(연락처 검색기 · 현황자료검색 · 메신저도우미)이 <strong>엑셀 한 장으로 이어집니다.</strong>
   </div>
 
 </div>
