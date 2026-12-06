@@ -1,0 +1,49 @@
+<div class="sk tone-amber">
+
+  <div class="s-head">
+    <div class="s-head__main">
+      <span class="s-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> ③ 단축키 · 지우고 추가</span>
+      <h2 class="s-title">내 단축키 만들기 &mdash; 원 단위 숫자 변환</h2>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <div class="col">
+      <div class="s-h3">지우기 (내 손으로)</div>
+      <ol class="list list--num">
+        <li><code>내설정.ahk</code> 의 "내 단축키"에서 <code>^!#n::RunTarget("notepad.exe")</code> 줄 삭제</li>
+        <li>저장 &rarr; <strong class="hl">스크립트 재시작</strong></li>
+        <li><code>Ctrl+Alt+Win+N</code> &rarr; <strong>이제 메모장이 안 열립니다</strong></li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-info"></i>&nbsp;
+        단축키 한 줄 = <strong>키 조합 :: 할 일</strong>. 줄 끝 <code>; 설명</code> 은 단축키 도움말에 나옵니다.
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="s-h3">추가하기 (안티그래비티에게)</div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 15px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
+
+<span class="c-keyword">AGENTS.md 읽고,</span>
+Ctrl+Alt+Win+C 를 누르면
+드래그해 둔 숫자를 "1,234,567원"
+모양으로 바꿔 붙여넣는 단축키를
+추가해줘.
+
+- 이미 쓰는 단축키인지 먼저 검색
+- 숫자가 아니면 아무것도 하지 않기
+
+다 하면 문법 검사하고 알려줘.</pre>
+        </div>
+      </div>
+      <p class="tag">메모장에 <code>1234567</code> 쓰고 드래그 &rarr; 단축키 &rarr; <code>1,234,567원</code> &nbsp;&middot;&nbsp; 도전: 한글 금액도 함께</p>
+    </div>
+
+  </div>
+
+</div>

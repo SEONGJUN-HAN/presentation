@@ -1,75 +1,42 @@
 <div class="sk tone-amber">
 
-  <!-- 고리 그림 — 이 장에서만 쓰는 모양이라 여기에 둡니다 -->
-  <style>
-    .lp-rows { display: flex; flex-direction: column; gap: 4px; }
-    .lp-row { display: flex; align-items: center; gap: 10px; font-size: var(--fs-sm);
-              background: var(--bg-secondary); border: 1px solid var(--border);
-              border-radius: 8px; padding: 3px 12px; color: var(--text-main); }
-    .lp-who { flex: none; min-width: 40px; text-align: center; font-size: var(--fs-xs); font-weight: 700;
-              border-radius: 99px; padding: 1px 8px; border: 1px solid var(--text-dim); color: var(--text-dim); }
-    .lp-who--ai { background: var(--tone); border-color: var(--tone); color: var(--bg-primary); }
-    .lp-loop { border: 2px dashed var(--text-dim); border-radius: 12px; padding: 6px 10px 8px; }
-    .lp-loop--ai { border-color: var(--tone); }
-    .lp-loop__label { font-size: var(--fs-xs); font-weight: 700; color: var(--text-dim); margin: 0 0 4px 4px; }
-    .lp-loop--ai .lp-loop__label { color: var(--tone); }
-  </style>
-
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-lightbulb"></i> 개념</span>
-      <h2 class="s-title">채팅 AI vs 코딩 에이전트 — 누가 고리를 도느냐</h2>
+      <span class="s-badge"><i class="fa-solid fa-bolt"></i> 런처 소개</span>
+      <h2 class="s-title">런처는 조용히 떠 있다가, 부르면 일해 주는 도우미</h2>
     </div>
   </div>
 
   <p class="lead">
-    2교시 전북AI에서는 파일을 받아 <strong>내가</strong> 덮어쓰고, 새로고침하고, 확인했습니다.<br>
-    코딩 에이전트는 <strong class="hl">내 PC에서 직접 실행해 보고, 스스로 고칩니다.</strong>
+    작업표시줄 오른쪽 <strong class="hl">트레이의 초록 H 아이콘</strong>이 "켜져 있다"는 표시입니다.<br>
+    창은 없고, <strong>부를 때만</strong> 나옵니다. 부르는 방법이 세 가지 &mdash; 그게 주요 기능 세 가지입니다.
   </p>
 
-  <div class="cols">
-
-    <div class="card card--plain">
-      <p class="card__kicker" style="color:var(--text-dim);">💬 채팅 AI · 2교시 전북AI</p>
-      <div class="lp-loop">
-        <p class="lp-loop__label"><i class="fa-solid fa-rotate-left"></i>&nbsp; 될 때까지 <strong>사람이</strong> 반복</p>
-        <div class="lp-rows">
-          <div class="lp-row"><span class="lp-who">나</span> 요청하기</div>
-          <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 고친 파일 주기</div>
-          <div class="lp-row"><span class="lp-who">나</span> 덮어쓰고 실행하기</div>
-          <div class="lp-row"><span class="lp-who">나</span> 오류 복사해서 다시 요청</div>
-        </div>
-      </div>
-      <p class="card__end">
-        실행과 확인은 <strong>내 손으로.</strong>
-      </p>
-    </div>
-
+  <div class="cols cols--3">
     <div class="card card--pick">
-      <p class="card__kicker">🤖 코딩 에이전트 · 3교시 안티그래비티</p>
-      <div class="lp-rows">
-        <div class="lp-row"><span class="lp-who">나</span> 한 번 요청하기</div>
-        <div class="lp-loop lp-loop--ai">
-          <p class="lp-loop__label"><i class="fa-solid fa-rotate-right"></i>&nbsp; 될 때까지 <strong>AI가</strong> 반복</p>
-          <div class="lp-rows">
-            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 파일 열어 코드 고치기</div>
-            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 내 PC에서 실행하기</div>
-            <div class="lp-row"><span class="lp-who lp-who--ai">AI</span> 결과 · 오류 보고 판단</div>
-          </div>
-        </div>
-        <div class="lp-row"><span class="lp-who">나</span> 결과 확인하기</div>
-      </div>
-      <p class="card__end">
-        나는 <strong>말하고, 결과만 확인.</strong>
-      </p>
+      <p class="card__kicker">① 눌러서</p>
+      <div class="card__title">🎛 홈화면 = 실행 리모컨</div>
+      <p class="card__body">자주 쓰는 프로그램 · 사이트 · 폴더를 <strong>한 화면에 모아 두고</strong> 버튼 하나로 엽니다.</p>
+      <p class="card__end"><code>Ctrl + Alt + Win + Home</code></p>
     </div>
-
+    <div class="card card--plain">
+      <p class="card__kicker">② 쳐서</p>
+      <div class="card__title">⌨ 상용구</div>
+      <p class="card__body">짧은 글자를 치면 <strong>긴 문장으로 바뀝니다.</strong> 메일 인사말 · 서명 · 계좌 안내.</p>
+      <p class="card__end"><code>/wc</code> 를 치면 메일 문구</p>
+    </div>
+    <div class="card card--plain">
+      <p class="card__kicker">③ 단축키로</p>
+      <div class="card__title">⚡ 단축키 리모컨</div>
+      <p class="card__body">키 하나로 <strong>프로그램을 열거나 작은 자동화</strong>를 합니다. 이름 마스킹 · 서식 없이 붙여넣기.</p>
+      <p class="card__end"><code>Ctrl + Win + Alt + M</code></p>
+    </div>
   </div>
 
   <div class="note">
-    <i class="fa-solid fa-plug"></i>&nbsp;
-    AI가 직접 돌려 보려면 <strong>내 PC에 실행기가 있어야</strong> 합니다. 그래서 2교시에 오토핫키 · 파이썬 · 노드를 함께 깔았습니다.<br>
-    안티그래비티가 안 되는 PC는 <strong>2교시처럼 전북AI</strong>로 해도 됩니다.
+    <i class="fa-solid fa-repeat"></i>&nbsp;
+    세 가지 모두 같은 순서로 합니다 &mdash; <strong class="hl">써 보기 &rarr; 지우기 &rarr; 추가하기.</strong>
+    지우기는 내 손으로, 추가하기는 안티그래비티에게.
   </div>
 
 </div>

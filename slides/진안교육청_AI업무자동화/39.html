@@ -1,25 +1,49 @@
-<div class="sk sk-cover tone-amber">
-  <div class="sk-cover__glow"></div>
-  <div class="sk-cover__icon">📝</div>
-  <div class="sk-cover__label">숙제와 마무리</div>
-  <h2 class="sk-cover__title">내 업무 하나 골라<br><em>고쳐 오기</em></h2>
+<div class="sk tone-amber">
 
-  <div class="cols cols--3" style="flex: 0 0 auto; width: 100%; max-width: 1100px; text-align: left; margin-top: var(--sp-3);">
-    <div class="card card--pick">
-      <div class="card__title">① 고르기</div>
-      <p class="card__body">매주 반복하는 일 하나 &rarr; 두 게시판에서 <strong>맞는 도구 찾기</strong></p>
-    </div>
-    <div class="card card--plain">
-      <div class="card__title">② 고치기</div>
-      <p class="card__body">불편한 한 곳을 <strong>네 줄 틀</strong>로 전북AI에 요청</p>
-    </div>
-    <div class="card card--plain">
-      <div class="card__title">③ 알리기</div>
-      <p class="card__body">잘 되면 원작자에게 <strong>댓글</strong>, 옆자리 동료에게 <strong>한 번 보여 주기</strong></p>
+  <div class="s-head">
+    <div class="s-head__main">
+      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ② 상용구 · 써 보고 지우고 추가</span>
+      <h2 class="s-title">짧게 치면 긴 문장 &mdash; 메일 문구 · 내 정보 · 계좌 안내</h2>
     </div>
   </div>
 
-  <p class="sk-cover__desc" style="margin-top: var(--sp-4);">
-    도구는 이미 있습니다. <strong class="hl">고쳐 쓰면 내 것이 됩니다.</strong> &nbsp;감사합니다.
-  </p>
+  <div class="cols">
+
+    <div class="col">
+      <div class="s-h3">써 보기 · 지우기 (내 손으로)</div>
+      <ol class="list list--num">
+        <li>메모장을 열고 <code>/wc</code> 입력 &rarr; <strong>메일 문구</strong>(인사말 · 감사 · 서명)가 나옵니다</li>
+        <li><code>내설정.ahk</code> 의 <strong>내 정보</strong>(이름 · 소속 · 전화)를 내 것으로 고치고 재시작 &rarr; 다시 <code>/wc</code> : <strong>서명이 바뀝니다</strong></li>
+        <li>기억이 안 나면 <code>Ctrl+Alt+Win+S</code> 로 <strong>검색해서 넣기</strong></li>
+        <li><strong>지우기</strong>: 맨 아래 "내 핫스트링"의 예시 <code>/hb</code> 블록을 지우고 재시작 &rarr; 쳐도 안 나옴</li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-info"></i>&nbsp;
+        <code>/wc</code> 같은 공통 상용구는 런처 기본 파일에 있고, 내가 만드는 건 <strong>내설정.ahk 맨 아래</strong>에 둡니다.
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="s-h3">추가하기 (안티그래비티에게)</div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 15px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
+
+<span class="c-keyword">AGENTS.md 읽고,</span>
+<span class="c-keyword">/bank</span> 를 치면 아래 문장이
+들어가는 핫스트링을 추가해줘.
+
+"○○은행 000-0000-0000"
+
+같은 글자가 이미 있는지 먼저
+확인하고, 다 하면 문법 검사하고
+알려줘.</pre>
+        </div>
+      </div>
+      <p class="tag">재시작 후 메모장에서 <code>/bank</code> 를 쳐서 확인</p>
+    </div>
+
+  </div>
+
 </div>
