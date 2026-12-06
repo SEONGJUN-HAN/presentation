@@ -3,7 +3,10 @@
   <style>
     .s22 .vs { display: flex; align-items: stretch; gap: var(--sp-4); flex: 1; }
     .s22 .vs > .card { flex: 1; }
-    .s22 .vs__mid { align-self: center; font-size: var(--fs-lg); font-weight: 800; color: var(--text-dim); }
+    .s22 .vs__mid { align-self: center; flex: none; width: 110px; height: 110px; border-radius: 50%;
+                    display: flex; align-items: center; justify-content: center;
+                    background: var(--accent, #f59e0b); color: #1a1a1a; font-size: 44px; font-weight: 900; letter-spacing: 1px;
+                    box-shadow: 0 6px 18px rgba(0,0,0,.25); }
     .s22 .card__title { font-size: 34px; }
     .s22 .lp-rows { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
     .s22 .lp-row { font-size: 24px; line-height: 1.45; background: var(--bg-secondary); border: 1px solid var(--border);
@@ -30,7 +33,7 @@
       </div>
     </div>
 
-    <div class="vs__mid">vs</div>
+    <div class="vs__mid">VS</div>
 
     <div class="card card--pick">
       <div class="card__title">🤖 코딩 에이전트</div>
