@@ -2,24 +2,27 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> ③ 단축키 · 지우고 추가</span>
-      <h2 class="s-title">내 단축키 만들기 &mdash; 숫자를 한글 금액으로</h2>
+      <span class="s-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> ③ 단축키 · 말로 고치기</span>
+      <h2 class="s-title">단축키 하나 지우고, 숫자를 한글 금액으로 바꾸는 단축키 추가</h2>
     </div>
   </div>
 
   <div class="cols">
 
     <div class="col">
-      <div class="s-h3">지우기 (내 손으로)</div>
-      <ol class="list list--num">
-        <li><code>내설정.ahk</code> 의 "내 단축키"에서 <code>^!#n::RunTarget("notepad.exe")</code> 줄 삭제</li>
-        <li>저장 &rarr; <strong class="hl">스크립트 재시작</strong></li>
-        <li><code>Ctrl+Alt+Win+N</code> &rarr; <strong>이제 메모장이 안 열립니다</strong></li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-circle-info"></i>&nbsp;
-        단축키 한 줄 = <strong>키 조합 :: 할 일</strong>. 줄 끝 <code>; 설명</code> 은 단축키 도움말에 나옵니다.
+      <div class="s-h3">지우기 (안티그래비티에게)</div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
+
+<span class="c-keyword">AGENTS.md 읽고,</span>
+Ctrl+Alt+Win+N (메모장 여는
+단축키)를 지워줘.
+다 하면 문법 검사하고 알려줘.</pre>
+        </div>
       </div>
+      <p class="tag">재시작 후 <code>Ctrl+Alt+Win+N</code> &rarr; <strong>메모장이 안 열리면</strong> 성공</p>
     </div>
 
     <div class="col">
@@ -43,6 +46,11 @@ Ctrl+Alt+Win+C 를 누르면 드래그한
       <p class="tag">연습 칸: 실습예제 &rsaquo; 08_런처실습 &rsaquo; 한글 금액 탭 &nbsp;&middot;&nbsp; <strong>시간이 부족하면 시연만</strong></p>
     </div>
 
+  </div>
+
+  <div class="note">
+    <i class="fa-solid fa-circle-info"></i>&nbsp;
+    단축키를 직접 만들 줄 몰라도 됩니다. <strong>원하는 동작을 말로 정확히 적을수록</strong> 한 번에 됩니다 &mdash; 예시 · 걸러낼 것 · 아무것도 안 할 때를 적어 주세요.
   </div>
 
 </div>

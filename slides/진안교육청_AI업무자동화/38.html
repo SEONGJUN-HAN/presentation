@@ -2,44 +2,45 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-plus"></i> ① 홈화면 · 추가하기</span>
-      <h2 class="s-title">매일 여는 파일 · 사이트를 버튼으로 &mdash; 안티그래비티에게</h2>
+      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ② 상용구 · 써 보고 내 정보 바꾸기</span>
+      <h2 class="s-title">짧게 치면 긴 문장 &mdash; 서명에 들어갈 내 이름 · 메일 · 전화를 안티그래비티로</h2>
     </div>
   </div>
 
   <div class="cols">
 
     <div class="col">
-      <div class="code-tile-wrapper">
+      <div class="s-h3">써 보기</div>
+      <ol class="list list--num">
+        <li>메모장을 열고 <code>/wc</code> 입력 &rarr; <strong>메일 문구</strong>(인사말 · 감사 · 서명)가 나옵니다</li>
+        <li>서명에 <strong>다른 사람의 이름 · 전화</strong>가 들어 있는 걸 확인 &mdash; 이제 내 것으로 바꿉니다</li>
+        <li>기억이 안 나면 <code>Ctrl+Alt+Win+S</code> 로 <strong>검색해서 넣기</strong></li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-info"></i>&nbsp;
+        <code>/wc</code> 같은 공통 상용구는 런처에 기본으로 들어 있습니다. 서명의 이름 · 소속 · 메일 · 전화는 <strong>"내 정보"</strong> 한 곳에서 가져옵니다.
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="s-h3">내 정보 바꾸기 (안티그래비티에게)</div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
         <button class="copy-btn" onclick="copyCode(this)">복사</button>
         <div class="code-tile">
 <pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
 
 <span class="c-keyword">AGENTS.md 읽고,</span>
-런처에 새 묶음 '⭐ 내가 자주 쓰는 것'을
-만들고 버튼을 하나 넣어줘.
+런처의 '내 정보'를 아래로 바꿔줘.
 
-- 여는 것 : <span class="c-comment">(경로로 복사한 것 · 사이트 주소)</span>
-- 버튼 이름 : ○○
-- Alt 글자 : 겹치지 않는 걸로
+- 이름 : ○○○
+- 소속 : 진안교육지원청 ○○과
+- 메일 : ○○○@○○○
+- 전화 : 063-000-0000
 
 다 하면 문법 검사하고 알려줘.</pre>
         </div>
       </div>
-    </div>
-
-    <div class="col">
-      <ol class="list list--num">
-        <li>자주 여는 <strong>파일 · 폴더 · 사이트</strong> 하나 고르기</li>
-        <li>파일이면 <strong>Shift + 우클릭 &rarr; 경로로 복사</strong>, 사이트면 주소 복사</li>
-        <li>왼쪽 요청문의 ○○ 를 <strong>내 것으로</strong> 바꿔 안티그래비티에 붙여넣기</li>
-        <li>트레이 H 아이콘 우클릭 &rarr; <strong class="hl">스크립트 재시작</strong></li>
-        <li><code>Ctrl+Alt+Win+Home</code> &rarr; 새 묶음이 생겼는지 확인</li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-circle-check"></i>&nbsp;
-        AI가 "같은 Alt 글자가 있는지 먼저 검색"하고 "문법 검사"까지 하도록 <code>AGENTS.md</code> 에 적어 두었습니다.
-      </div>
+      <p class="tag">재시작 후 메모장에서 <code>/wc</code> 를 다시 쳐서 <strong>서명이 바뀌었는지</strong> 확인 &nbsp;&middot;&nbsp; <strong>실제 전화 · 메일은 내 것만</strong></p>
     </div>
 
   </div>

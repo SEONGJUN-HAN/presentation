@@ -1,52 +1,50 @@
-<div class="sk sk--photo tone-amber" style="--photo-dim: .3;">
-  <img class="sk-bg" src="img/AI업무자동화/33_handover.png" alt="">
+<div class="sk tone-amber">
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-robot"></i> 같이 해보기</span>
-      <h2 class="s-title">안티그래비티 시작 — 폴더를 열고, 인수인계서부터</h2>
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> ① 홈화면 · 말로 고치기</span>
+      <h2 class="s-title">버튼 하나 지우고, 내 버튼 하나 추가 &mdash; 안티그래비티에게</h2>
     </div>
   </div>
-
-  <p class="lead">
-    새로 온 직원에게 업무 인수인계서를 주듯, AI에게도 <code>AGENTS.md</code> 를 줍니다.<br>
-    그래서 모든 요청은 <strong class="hl">"AGENTS.md 읽고,"</strong> 로 시작합니다.
-  </p>
 
   <div class="cols">
 
     <div class="col">
-      <ol class="list list--num">
-        <li>안티그래비티 실행 &rarr; <strong>구글 계정</strong> 로그인</li>
-        <li><strong>Open Folder</strong> &rarr; 설치 꾸러미의 <code>런처</code> 폴더</li>
-        <li>명령 실행은 <strong>나에게 확인받도록</strong> 설정</li>
-        <li>오른쪽 질문 붙여넣기 &rarr; 대답 읽어 보기</li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-rotate"></i>&nbsp;
-        AI가 고친 뒤에는 항상 트레이 <strong>H 아이콘 우클릭 &rarr; 스크립트 재시작</strong>.
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 15px;"><span class="c-comment">; 지우기 — 안티그래비티에 이렇게</span>
+<span class="c-keyword">AGENTS.md 읽고,</span>
+런처 홈화면에서 '문서 용량 줄이기'
+버튼을 지워줘. 다 하면 문법 검사하고 알려줘.</pre>
+        </div>
+      </div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 15px;"><span class="c-comment">; 추가하기 — 안티그래비티에 이렇게</span>
+<span class="c-keyword">AGENTS.md 읽고,</span>
+런처에 새 묶음 '⭐ 내가 자주 쓰는 것'을
+만들고 버튼을 하나 넣어줘.
+- 여는 것 : <span class="c-comment">(경로로 복사한 것 · 사이트 주소)</span>
+- 버튼 이름 : ○○
+- Alt 글자 : 겹치지 않는 걸로
+다 하면 문법 검사하고 알려줘.</pre>
+        </div>
       </div>
     </div>
 
     <div class="col">
-      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
-        <button class="copy-btn" onclick="copyCode(this)">코드 복사</button>
-        <div class="code-tile">
-<pre style="font-size: 17px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
-
-<span class="c-keyword">AGENTS.md 읽고,</span>
-이 폴더가 뭐 하는 건지,
-내가 바꿀 수 있는 게 뭔지
-쉬운 말로 알려줘.</pre>
-        </div>
-      </div>
-      <div class="card card--plain">
-        <div class="card__title">📋 AGENTS.md 에 적어 둔 것</div>
-        <ul class="list list--dot">
-          <li>버튼 · 단축키 · 상용구는 <strong>내설정.ahk 에만</strong></li>
-          <li>같은 단축키가 있는지 <strong>먼저 검색</strong></li>
-          <li>고친 뒤 <strong>문법 검사</strong>, 바꾼 곳을 쉬운 말로 보고</li>
-        </ul>
+      <ol class="list list--num">
+        <li>안티그래비티에서 <strong>지우기 요청</strong>을 붙여넣기 &rarr; AI가 알아서 파일을 찾아 고칩니다</li>
+        <li>자주 여는 <strong>파일 · 폴더 · 사이트</strong> 하나 고르기 (파일은 <strong>Shift + 우클릭 &rarr; 경로로 복사</strong>)</li>
+        <li><strong>추가 요청</strong>의 ○○ 를 내 것으로 바꿔 붙여넣기</li>
+        <li>트레이 H 아이콘 우클릭 &rarr; <strong class="hl">스크립트 재시작</strong></li>
+        <li><code>Ctrl+Alt+Win+Home</code> &rarr; 버튼이 사라지고, 새 묶음이 생겼는지 확인</li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-check"></i>&nbsp;
+        AI가 "같은 Alt 글자가 있는지 먼저 검색"하고 "문법 검사"까지 하도록 <code>AGENTS.md</code> 에 적어 두었습니다. <strong>코드는 열어 볼 필요가 없습니다.</strong>
       </div>
     </div>
 
