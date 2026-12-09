@@ -2,54 +2,45 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-bolt"></i> ③ 단축키 · 써 보기</span>
-      <h2 class="s-title">키 하나로 프로그램을 열고, 작은 자동화를 한다</h2>
+      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ② 상용구 · 써 보고 내 정보 바꾸기</span>
+      <h2 class="s-title">짧게 치면 긴 문장 &mdash; 서명에 들어갈 내 이름 · 메일 · 전화를 안티그래비티로</h2>
     </div>
   </div>
 
   <div class="cols">
 
-    <div class="col" style="flex: 1.3;">
-      <table class="tbl--key">
-        <thead>
-          <tr><th style="width: 40%;">단축키</th><th>하는 일</th></tr>
-        </thead>
-        <tbody>
-          <tr class="highlight">
-            <td>Ctrl+Alt+Win+N</td>
-            <td><span class="hl">프로그램 열기</span> &mdash; 메모장 (내설정에 예시로 들어 있음)</td>
-          </tr>
-          <tr class="highlight">
-            <td>Ctrl+Win+Alt+M</td>
-            <td><span class="hl">작은 자동화</span> &mdash; 드래그한 글의 <strong>이름 마스킹</strong></td>
-          </tr>
-          <tr>
-            <td>Ctrl+Shift+V</td>
-            <td>서식 없이 붙여넣기</td>
-          </tr>
-          <tr>
-            <td>Alt+드래그 · Alt+휠</td>
-            <td>창 옮기기 · 투명도 조절</td>
-          </tr>
-        </tbody>
-      </table>
+    <div class="col">
+      <div class="s-h3">써 보기</div>
+      <ol class="list list--num">
+        <li>메모장을 열고 <code>/wc</code> 입력 &rarr; <strong>메일 문구</strong>(인사말 · 감사 · 서명)가 나옵니다</li>
+        <li>서명에 <strong>다른 사람의 이름 · 전화</strong>가 들어 있는 걸 확인 &mdash; 이제 내 것으로 바꿉니다</li>
+        <li>기억이 안 나면 <code>Ctrl+Alt+Win+S</code> 로 <strong>검색해서 넣기</strong></li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-info"></i>&nbsp;
+        <code>/wc</code> 같은 공통 상용구는 런처에 기본으로 들어 있습니다. 서명의 이름 · 소속 · 메일 · 전화는 <strong>"내 정보"</strong> 한 곳에서 가져옵니다.
+      </div>
     </div>
 
     <div class="col">
-      <div class="s-h3">이름 마스킹 해 보기</div>
-      <p class="card__body">아래 글을 메모장에 붙여넣고 <strong>드래그</strong> &rarr; <code>Ctrl+Win+Alt+M</code> &rarr; 확인 창에서 체크 &rarr; 바꾸기</p>
+      <div class="s-h3">내 정보 바꾸기 (안티그래비티에게)</div>
       <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
         <button class="copy-btn" onclick="copyCode(this)">복사</button>
         <div class="code-tile">
-<pre style="font-size: 16px;">담당자 원종환 주무관, 이산 선생님,
-남궁민수 팀장에게 문의하세요.</pre>
+<pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
+
+<span class="c-keyword">AGENTS.md 읽고,</span>
+런처의 '내 정보'를 아래로 바꿔줘.
+
+- 이름 : ○○○
+- 소속 : 진안교육지원청 ○○과
+- 메일 : ○○○@○○○
+- 전화 : 063-000-0000
+
+다 하면 문법 검사하고 알려줘.</pre>
         </div>
       </div>
-      <p class="tag">원종환 &rarr; 원OO · 이산 &rarr; 이O &nbsp;(직급은 그대로) &nbsp;&middot;&nbsp; 연습 칸: 08_런처실습 &rsaquo; 이름 마스킹 탭</p>
-      <div class="note">
-        <i class="fa-solid fa-list-check"></i>&nbsp;
-        이름은 규칙으로 짐작하므로 <strong>바꾸기 전 확인 창에서 직접 고를 수</strong> 있습니다.
-      </div>
+      <p class="tag">재시작 후 메모장에서 <code>/wc</code> 를 다시 쳐서 <strong>서명이 바뀌었는지</strong> 확인 &nbsp;&middot;&nbsp; <strong>실제 전화 · 메일은 내 것만</strong></p>
     </div>
 
   </div>

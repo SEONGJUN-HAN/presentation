@@ -1,46 +1,103 @@
 <div class="sk tone-amber">
 
+  <!-- 런처 화면 흉내 — 이 장에서만 쓰는 모양이라 여기에 둡니다 -->
+  <style>
+    .lm { background: var(--bg-code); border: 1px solid var(--surface-line); border-radius: var(--r-md);
+          padding: 12px 14px; box-shadow: 0 8px 24px rgba(0,0,0,.35);
+          display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .lm-grp { font-size: 11px; color: var(--tone); margin: 0 0 4px 0; font-weight: 700; }
+    .lm-list { display: flex; flex-direction: column; gap: 3px; font-size: 11px; margin-bottom: 8px; }
+    .lm-list div { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 4px; padding: 4px 7px; }
+    .lm-grp--mine { color: var(--text-main); }
+    .lm-list--mine div { border-color: var(--text-dim); }
+    .lm-list--new div { border: 1px dashed var(--tone); }
+  </style>
+
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ② 상용구 · 써 보고 내 정보 바꾸기</span>
-      <h2 class="s-title">짧게 치면 긴 문장 &mdash; 서명에 들어갈 내 이름 · 메일 · 전화를 안티그래비티로</h2>
+      <span class="s-badge"><i class="fa-solid fa-hand-pointer"></i> ① 홈화면 · 써 보기</span>
+      <h2 class="s-title">홈화면 = 프로그램을 모아 둔 실행 리모컨</h2>
     </div>
   </div>
 
+  <p class="lead">
+    어느 화면에서든 <strong class="hl">Ctrl + Alt + Win + Home</strong>.
+    버튼을 누르거나 <strong>Alt + 괄호 안 글자</strong>, 닫기는 <code>Esc</code>.
+  </p>
+
   <div class="cols">
 
+    <!-- 좌: 배포판 런처 목업 (3열) -->
     <div class="col">
-      <div class="s-h3">써 보기</div>
-      <ol class="list list--num">
-        <li>메모장을 열고 <code>/wc</code> 입력 &rarr; <strong>메일 문구</strong>(인사말 · 감사 · 서명)가 나옵니다</li>
-        <li>서명에 <strong>다른 사람의 이름 · 전화</strong>가 들어 있는 걸 확인 &mdash; 이제 내 것으로 바꿉니다</li>
-        <li>기억이 안 나면 <code>Ctrl+Alt+Win+S</code> 로 <strong>검색해서 넣기</strong></li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-circle-info"></i>&nbsp;
-        <code>/wc</code> 같은 공통 상용구는 런처에 기본으로 들어 있습니다. 서명의 이름 · 소속 · 메일 · 전화는 <strong>"내 정보"</strong> 한 곳에서 가져옵니다.
+      <div class="lm">
+        <div>
+          <p class="lm-grp">📄 문서 · 인쇄</p>
+          <div class="lm-list">
+            <div>한글 편집기 (1)</div>
+            <div>PDF 합치기 등 (2)</div>
+            <div>PDF 페이지 번호 (N)</div>
+            <div>PDF 마스킹 출력 (3)</div>
+            <div>문서 용량 줄이기 (9)</div>
+            <div>공문 만들기 (K)</div>
+          </div>
+          <p class="lm-grp">🔎 조회 · 검색</p>
+          <div class="lm-list">
+            <div>메신저도우미 (4)</div>
+            <div>컴퓨터 자료 검색 (5)</div>
+            <div>현황자료검색 (0)</div>
+          </div>
+        </div>
+        <div>
+          <p class="lm-grp">🧮 변환 · 계산</p>
+          <div class="lm-list">
+            <div>스캔 리네임 1회 (S)</div>
+          </div>
+          <p class="lm-grp">🖥 창 · 화면</p>
+          <div class="lm-list">
+            <div>창 자동 정렬 (W)</div>
+            <div>지금 창 위치 기억 (R)</div>
+            <div>이모티콘 입력기 (E)</div>
+          </div>
+          <p class="lm-grp">🍱 EAT · 에듀파인</p>
+          <div class="lm-list">
+            <div>EAT 공고 등 도우미 (G)</div>
+            <div>원인행위 도우미 (D)</div>
+            <div>마트 계산기 (8)</div>
+          </div>
+        </div>
+        <div>
+          <p class="lm-grp lm-grp--mine">⚙ 매크로 · 도움말</p>
+          <div class="lm-list lm-list--mine">
+            <div>핫스트링 검색 (H)</div>
+            <div>단축키 도움말 (F)</div>
+          </div>
+          <p class="lm-grp">＋ 곧 말로 지우고 · 추가</p>
+          <div class="lm-list lm-list--new">
+            <div>⭐ 내가 자주 쓰는 것</div>
+            <div>✍ 내 상용구</div>
+          </div>
+        </div>
       </div>
     </div>
 
+    <!-- 우: 안내 -->
     <div class="col">
-      <div class="s-h3">내 정보 바꾸기 (안티그래비티에게)</div>
-      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
-        <button class="copy-btn" onclick="copyCode(this)">복사</button>
-        <div class="code-tile">
-<pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
-
-<span class="c-keyword">AGENTS.md 읽고,</span>
-런처의 '내 정보'를 아래로 바꿔줘.
-
-- 이름 : ○○○
-- 소속 : 진안교육지원청 ○○과
-- 메일 : ○○○@○○○
-- 전화 : 063-000-0000
-
-다 하면 문법 검사하고 알려줘.</pre>
-        </div>
+      <div class="s-h3">눌러 볼 것 세 가지</div>
+      <ul class="list list--icon">
+        <li><i class="fa-solid fa-pen-nib"></i>
+          <strong>공문 만들기 (K)</strong> &mdash; 1교시에 쓴 그 도구가 버튼 하나로</li>
+        <li><i class="fa-solid fa-compress"></i>
+          <strong>문서 용량 줄이기 (9)</strong> &mdash; 파일 올릴 때 용량 걸릴 때</li>
+        <li><i class="fa-solid fa-circle-question"></i>
+          <strong>단축키 도움말 (F)</strong> &mdash; 쓸 만한 게 있으면 그게 오늘의 수확</li>
+      </ul>
+      <p class="card__body">
+        이 버튼들이 코드 어디에 있는지는 몰라도 됩니다. <strong>다음 장에서 안티그래비티가 찾아 고칩니다.</strong>
+      </p>
+      <div class="note">
+        <i class="fa-solid fa-triangle-exclamation"></i>&nbsp;
+        한글 편집기 · JB업무ON은 <strong>그 프로그램이 깔린 PC에서만</strong> 열립니다.
       </div>
-      <p class="tag">재시작 후 메모장에서 <code>/wc</code> 를 다시 쳐서 <strong>서명이 바뀌었는지</strong> 확인 &nbsp;&middot;&nbsp; <strong>실제 전화 · 메일은 내 것만</strong></p>
     </div>
 
   </div>

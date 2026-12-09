@@ -2,55 +2,52 @@
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ② 상용구 · 지우고 추가</span>
-      <h2 class="s-title">쓰던 상용구 하나 지우고, 자주 쓰는 문장 하나 추가</h2>
+      <span class="s-badge"><i class="fa-solid fa-robot"></i> ① 홈화면 · 말로 고치기</span>
+      <h2 class="s-title">버튼 하나 지우고, 내 버튼 하나 추가 &mdash; 안티그래비티에게</h2>
     </div>
   </div>
 
   <div class="cols">
 
     <div class="col">
-      <div class="s-h3">지우기 (안티그래비티에게)</div>
       <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
         <button class="copy-btn" onclick="copyCode(this)">복사</button>
         <div class="code-tile">
-<pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
-
+<pre style="font-size: 15px;"><span class="c-comment">; 지우기 — 안티그래비티에 이렇게</span>
 <span class="c-keyword">AGENTS.md 읽고,</span>
-내 상용구에 예시로 들어 있는
-<span class="c-keyword">/hb</span> 를 지워줘.
+런처 홈화면에서 '문서 용량 줄이기'
+버튼을 지워줘. 다 하면 문법 검사하고 알려줘.</pre>
+        </div>
+      </div>
+      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
+        <button class="copy-btn" onclick="copyCode(this)">복사</button>
+        <div class="code-tile">
+<pre style="font-size: 15px;"><span class="c-comment">; 추가하기 — 안티그래비티에 이렇게</span>
+<span class="c-keyword">AGENTS.md 읽고,</span>
+런처에 새 묶음 '⭐ 내가 자주 쓰는 것'을
+만들고 버튼을 하나 넣어줘.
+- 여는 것 : <span class="c-comment">(경로로 복사한 것 · 사이트 주소)</span>
+- 버튼 이름 : ○○
+- Alt 글자 : 겹치지 않는 걸로
 다 하면 문법 검사하고 알려줘.</pre>
         </div>
       </div>
-      <p class="tag">재시작 후 메모장에서 <code>/hb</code> 를 쳐도 <strong>안 나오면</strong> 성공</p>
     </div>
 
     <div class="col">
-      <div class="s-h3">추가하기 (안티그래비티에게)</div>
-      <div class="code-tile-wrapper" style="flex: 0 0 auto; min-height: 0;">
-        <button class="copy-btn" onclick="copyCode(this)">복사</button>
-        <div class="code-tile">
-<pre style="font-size: 16px;"><span class="c-comment">; (안티그래비티에 이렇게)</span>
-
-<span class="c-keyword">AGENTS.md 읽고,</span>
-<span class="c-keyword">/bank</span> 를 치면 아래 문장이
-들어가는 핫스트링을 추가해줘.
-
-"○○은행 000-0000-0000"
-
-같은 글자가 이미 있는지 먼저
-확인하고, 다 하면 문법 검사하고
-알려줘.</pre>
-        </div>
+      <ol class="list list--num">
+        <li>안티그래비티에서 <strong>지우기 요청</strong>을 붙여넣기 &rarr; AI가 알아서 파일을 찾아 고칩니다</li>
+        <li>자주 여는 <strong>파일 · 폴더 · 사이트</strong> 하나 고르기 (파일은 <strong>Shift + 우클릭 &rarr; 경로로 복사</strong>)</li>
+        <li><strong>추가 요청</strong>의 ○○ 를 내 것으로 바꿔 붙여넣기</li>
+        <li>트레이 H 아이콘 우클릭 &rarr; <strong class="hl">스크립트 재시작</strong></li>
+        <li><code>Ctrl+Alt+Win+Home</code> &rarr; 버튼이 사라지고, 새 묶음이 생겼는지 확인</li>
+      </ol>
+      <div class="note">
+        <i class="fa-solid fa-circle-check"></i>&nbsp;
+        AI가 "같은 Alt 글자가 있는지 먼저 검색"하고 "문법 검사"까지 하도록 <code>AGENTS.md</code> 에 적어 두었습니다. <strong>코드는 열어 볼 필요가 없습니다.</strong>
       </div>
-      <p class="tag">재시작 후 메모장에서 <code>/bank</code> 를 쳐서 확인</p>
     </div>
 
-  </div>
-
-  <div class="note">
-    <i class="fa-solid fa-circle-info"></i>&nbsp;
-    <code>/hb</code> 는 예시 파일에만 있어서 PC에 따라 없을 수 있습니다. 없다고 나오면 <strong>그대로 둬도 정상</strong>입니다. 내가 만든 상용구는 모두 <strong>"내 핫스트링"</strong> 칸에 쌓입니다.
   </div>
 
 </div>
