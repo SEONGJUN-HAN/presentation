@@ -1,43 +1,51 @@
-<div class="sk tone-amber">
+<div class="sk tone-amber s09">
+
+  <style>
+    .s09 .flow { flex: 1; align-items: stretch; }
+    .s09 .flow > .card { flex: 1; }
+    .s09 .flow > .card--pick { flex: 1.6; }
+    .s09 .s09-shot { display: block; width: 100%; min-height: 0; flex: 1 1 0; object-fit: contain; object-position: center bottom;
+                     margin-top: 8px; }
+    .s09 .s09-cap { font-size: var(--fs-xs); color: var(--text-dim); text-align: center; margin: 4px 0 0; }
+  </style>
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-keyboard"></i> ① 실습</span>
-      <h2 class="s-title">복무 달력 설치하고 월간일정에서 보기</h2>
+      <span class="s-badge"><i class="fa-solid fa-puzzle-piece"></i> ① 크롬 확장</span>
+      <h2 class="s-title">나이스 복무 달력 — 조회수 1위, 그리고 내 업무달력</h2>
     </div>
-    <span class="s-pill">업무포털 로그인 필요</span>
+    <span class="s-pill">14,085회 · 두 게시판 통틀어 1위</span>
   </div>
 
-  <div class="cols">
+  <div class="flow">
 
-    <div class="col">
-      <ol class="list list--num list--spread">
-        <li>게시글에서 <strong>크롬 웹스토어</strong>(엣지는 엣지 스토어) 바로가기 &rarr; <strong>추가</strong></li>
-        <li><strong>업무포털</strong>에 인증서로 로그인 &rarr; <strong>나이스</strong> 초기화면</li>
-        <li><strong>월간일정</strong>의 <strong class="hl">[부서 복무]</strong> 단추를 누릅니다</li>
-        <li><strong>[대상자 설정]</strong>에서 볼 직원만 골라 저장합니다</li>
-      </ol>
-      <div class="note">
-        <i class="fa-solid fa-eye-slash"></i>&nbsp;
-        화면에 <strong>직원 복무</strong>가 뜹니다. 화면을 함께 볼 때는 <strong>내 부서만</strong>, 사유는 가려 두세요.
-      </div>
+    <div class="card card--plain">
+      <p class="card__kicker">게시판 도구</p>
+      <div class="card__title"><a href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000649&amp;menuCd=DOM_000000106011002001&amp;dataSid=1141424" target="_blank">📅 나이스 부서 복무 달력</a></div>
+      <p class="card__body">
+        나이스 <strong>월간일정</strong>에 부서원의
+        <strong>연가 · 출장 · 병가</strong>가 같이 뜹니다.<br>
+        "오늘 누가 없지?"를 한 화면에서.
+      </p>
+      <p class="card__end">업무망 + 인증서로 나이스에 들어가야 보입니다</p>
     </div>
 
-    <div class="col">
-      <div class="note">
-        <i class="fa-solid fa-store-slash"></i>&nbsp;
-        <strong>스토어가 안 열리면</strong> (폐쇄망 등) ZIP으로: <code>chrome://extensions</code> &rarr; <strong>개발자 모드</strong> 켜기 &rarr; ZIP을 <strong>풀지 말고 그대로</strong> 화면에 끌어다 놓기
-      </div>
-      <div class="note">
-        <i class="fa-solid fa-circle-question"></i>&nbsp;
-        안 보이면 &rarr; 확장 <strong>사용 스위치</strong>가 켜졌는지, 나이스 화면을 <strong>새로고침</strong>했는지. 예전 개발자 모드 설치본이 있으면 <strong>먼저 제거</strong>.
-      </div>
-      <div class="note">
-        <i class="fa-solid fa-lock"></i>&nbsp;
-        나이스 화면의 복무를 보기 좋게 정리할 뿐, <strong>외부 서버로 보내지 않습니다.</strong> 대상자 설정은 내 브라우저에만 저장됩니다.
-      </div>
+    <i class="fa-solid fa-arrow-right flow__arrow"></i>
+
+    <div class="card card--pick">
+      <p class="card__kicker">같은 출발점에서, 내 방식으로</p>
+      <div class="card__title">📺 행정실 업무달력</div>
+      <p class="card__body">복무 · 일정을 <strong>구글 캘린더</strong>로 연동 &rarr; 행정실 <strong>TV에 상시</strong> &rarr; 직원은 <strong>휴대폰</strong>으로 구독</p>
+      <img class="s09-shot" src="img/진안교육청_AI업무자동화/09_kiosk.jpg" alt="행정실 TV에 띄운 업무달력 (이름·복무는 흐리게)">
+      <p class="s09-cap">📺 행정실 TV 화면 &nbsp;·&nbsp; <strong>시연:</strong> 노트북에서 실제로 띄워 보기</p>
     </div>
 
+  </div>
+
+  <div class="note">
+    <i class="fa-solid fa-arrow-right-to-bracket"></i>&nbsp;
+    크롬 확장은 <strong>폴더째 고쳐 다시 불러오면</strong> 내 것이 됩니다 &rarr; <strong class="hl">2교시에 직접 고쳐 봅니다</strong>(연락처 검색기).
+    구글로 올리는 일정은 <strong>공유 범위를 직원으로 한정</strong>하고, 사유는 적지 않습니다.
   </div>
 
 </div>

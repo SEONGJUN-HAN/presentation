@@ -1,51 +1,67 @@
-<div class="sk tone-amber s09">
+<div class="sk tone-amber s02">
 
   <style>
-    .s09 .flow { flex: 1; align-items: stretch; }
-    .s09 .flow > .card { flex: 1; }
-    .s09 .flow > .card--pick { flex: 1.6; }
-    .s09 .s09-shot { display: block; width: 100%; min-height: 0; flex: 1 1 0; object-fit: contain; object-position: center bottom;
-                     margin-top: 8px; }
-    .s09 .s09-cap { font-size: var(--fs-xs); color: var(--text-dim); text-align: center; margin: 4px 0 0; }
+    .s02 .card { justify-content: flex-start; }
+    .s02 .card__icon { font-size: 40px; }
+    .s02 .card__title { font-size: 22px; white-space: nowrap; }
+    .s02 .card__body { font-size: 17px; }
+    .s02 .card__end { font-size: 15px; }
   </style>
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-puzzle-piece"></i> ① 크롬 확장</span>
-      <h2 class="s-title">나이스 복무 달력 — 조회수 1위, 그리고 내 업무달력</h2>
+      <span class="s-badge"><i class="fa-solid fa-shapes"></i> 1교시 시작</span>
+      <h2 class="s-title">도구는 대표 다섯 유형으로 온다</h2>
     </div>
-    <span class="s-pill">14,085회 · 두 게시판 통틀어 1위</span>
   </div>
+
+  <p class="lead">
+    게시판의 도구 200여 건, 하나씩 외울 필요 없습니다. 겉모습은 제각각이지만 <strong>대표 유형은 다섯 가지</strong> 정도로 묶입니다.<br>
+    유형을 알면 <strong class="hl">그대로 쓸지, 고쳐 쓸 수 있을지</strong>가 보입니다.
+  </p>
 
   <div class="flow">
-
     <div class="card card--plain">
-      <p class="card__kicker">게시판 도구</p>
-      <div class="card__title"><a href="https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000649&amp;menuCd=DOM_000000106011002001&amp;dataSid=1141424" target="_blank">📅 나이스 부서 복무 달력</a></div>
-      <p class="card__body">
-        나이스 <strong>월간일정</strong>에 부서원의
-        <strong>연가 · 출장 · 병가</strong>가 같이 뜹니다.<br>
-        "오늘 누가 없지?"를 한 화면에서.
-      </p>
-      <p class="card__end">업무망 + 인증서로 나이스에 들어가야 보입니다</p>
+      <div class="card__icon">🧩</div>
+      <div class="card__title">① 크롬 확장</div>
+      <p class="card__body">브라우저 화면에 기능을 붙인다</p>
+      <p class="card__end">나이스 복무 달력</p>
     </div>
-
     <i class="fa-solid fa-arrow-right flow__arrow"></i>
-
-    <div class="card card--pick">
-      <p class="card__kicker">같은 출발점에서, 내 방식으로</p>
-      <div class="card__title">📺 행정실 업무달력</div>
-      <p class="card__body">복무 · 일정을 <strong>구글 캘린더</strong>로 연동 &rarr; 행정실 <strong>TV에 상시</strong> &rarr; 직원은 <strong>휴대폰</strong>으로 구독</p>
-      <img class="s09-shot" src="img/진안교육청_AI업무자동화/09_kiosk.jpg" alt="행정실 TV에 띄운 업무달력 (이름·복무는 흐리게)">
-      <p class="s09-cap">📺 행정실 TV 화면 &nbsp;·&nbsp; <strong>시연:</strong> 노트북에서 실제로 띄워 보기</p>
+    <div class="card card--plain">
+      <div class="card__icon">🔌</div>
+      <div class="card__title">② AI 연결</div>
+      <p class="card__body">AI에 자료 · 도구를 꽂는다</p>
+      <p class="card__end">지침 자문</p>
     </div>
-
+    <i class="fa-solid fa-arrow-right flow__arrow"></i>
+    <div class="card card--pick">
+      <div class="card__icon">⌨️</div>
+      <div class="card__title">③ 내 PC 스크립트</div>
+      <p class="card__body">내 PC에서 대신 누르고 입력한다</p>
+      <p class="card__body" style="font-size:14px; color:var(--text-dim); white-space:nowrap;">오토핫키 · 파이썬 · …</p>
+      <p class="card__end">원인행위 3종</p>
+    </div>
+    <i class="fa-solid fa-arrow-right flow__arrow"></i>
+    <div class="card card--plain">
+      <div class="card__icon">📄</div>
+      <div class="card__title">④ HTML 파일</div>
+      <p class="card__body">더블클릭하면 열리는 파일 하나</p>
+      <p class="card__end">공문 만들기</p>
+    </div>
+    <i class="fa-solid fa-arrow-right flow__arrow"></i>
+    <div class="card card--plain">
+      <div class="card__icon">📦</div>
+      <div class="card__title">⑤ 설치형 앱</div>
+      <p class="card__body">깔고 그대로 쓴다 (exe)</p>
+      <p class="card__end">JB업무ON</p>
+    </div>
   </div>
 
+
   <div class="note">
-    <i class="fa-solid fa-arrow-right-to-bracket"></i>&nbsp;
-    크롬 확장은 <strong>폴더째 고쳐 다시 불러오면</strong> 내 것이 됩니다 &rarr; <strong class="hl">2교시에 직접 고쳐 봅니다</strong>(연락처 검색기).
-    구글로 올리는 일정은 <strong>공유 범위를 직원으로 한정</strong>하고, 사유는 적지 않습니다.
+    <i class="fa-solid fa-hand-point-right"></i>&nbsp;
+    1교시는 이 순서로 하나씩 보고, 끝에 <strong>"이 모양, 고칠 수 있나?"</strong>를 표로 정리합니다.
   </div>
 
 </div>

@@ -1,56 +1,33 @@
-<div class="sk tone-amber s23">
-
-  <style>
-    .s23 .flow > .card { justify-content: flex-start; padding-top: 0; overflow: hidden; }
-    .s23 .s23-pic { height: 215px; margin: 0 calc(-1 * var(--sp-5)) 14px; overflow: hidden; position: relative;
-      -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
-              mask-image: linear-gradient(to bottom, #000 70%, transparent); }
-    .s23 .s23-pic img { position: absolute; width: 200%; top: -72px; }
-    .s23 .s23-pic--before img { left: -2%; filter: saturate(.6) brightness(.85); }
-    .s23 .s23-pic--after  img { left: -100%; }
-    .s23 .list li { padding-top: 3px; padding-bottom: 3px; }
-  </style>
+<div class="sk tone-amber">
 
   <div class="s-head">
     <div class="s-head__main">
-      <span class="s-badge"><i class="fa-solid fa-arrows-left-right"></i> 기존 → 이제</span>
-      <h2 class="s-title">고치고 나면 무엇이 달라지나</h2>
+      <span class="s-badge"><i class="fa-solid fa-hand-pointer"></i> 실습 ①</span>
+      <h2 class="s-title">확장 설치하고 우리 지원청 연락처 모으기</h2>
     </div>
   </div>
 
-  <div class="flow">
+  <div class="cols cols--right">
 
-    <div class="card card--plain">
-      <div class="s23-pic s23-pic--before"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="서류를 뒤지는 어수선한 책상"></div>
-      <p class="card__kicker" style="color:var(--text-dim);">지금까지</p>
-      <div class="card__title">🔍 매번 패널에서 찾기</div>
-      <ul class="list list--dot">
-        <li>브라우저 열고 사이드 패널 열고</li>
-        <li>이름 · 업무로 찾아서</li>
-        <li>번호를 보고 <strong>메신저에서 다시 검색</strong></li>
-        <li>내 업무 자료와는 <strong>따로 논다</strong></li>
-      </ul>
+    <div class="col">
+      <ol class="list list--num list--spread">
+        <li><code>실습\</code> 폴더의 연락처 검색기 zip을 <strong>압축 풀기</strong></li>
+        <li>크롬 주소창에 <code>chrome://extensions</code> (엣지는 <code>edge://extensions</code>)</li>
+        <li>오른쪽 위 <strong>개발자 모드</strong> 켜기</li>
+        <li><strong>압축해제된 확장 프로그램을 로드</strong> &rarr; 푼 폴더 선택</li>
+        <li><strong>교직원 인증서</strong>로 누리집 로그인 &rarr; 사이드 패널에서 <strong>진안교육지원청</strong> 모으기 (2~3분)</li>
+      </ol>
     </div>
 
-    <i class="fa-solid fa-arrow-right flow__arrow"></i>
-
-    <div class="card card--pick">
-      <div class="s23-pic s23-pic--after"><img src="img/진안교육청_AI업무자동화/23_before_after.png" alt="로봇과 함께 쪽지를 날려 보내는 정돈된 책상"></div>
-      <p class="card__kicker">이제</p>
-      <div class="card__title">📇 내 현황 검색에 넣고 쪽지까지</div>
-      <ul class="list list--dot">
-        <li>연락처를 <strong>엑셀로 내려받아</strong></li>
-        <li>현황자료검색에 <strong>끌어다 놓으면</strong></li>
-        <li>"급식 담당" 검색 &rarr; <strong>사람 카드</strong></li>
-        <li>카드의 ✉️ 한 번에 <strong class="hl">쪽지창</strong></li>
-      </ul>
+    <div class="col">
+      <img src="img/진안교육청_AI업무자동화/24_extensions.png" alt="크롬 확장 프로그램 화면 — ③ 개발자 모드 켜기, ④ 압축해제된 확장 프로그램 로드" style="display:block; width:100%; height:auto; object-fit:contain; border-radius:var(--r-md); border:1px solid var(--border);">
+      <p class="tag">③ 개발자 모드 · ④ 압축해제된 확장 프로그램 로드 (엣지는 글자만 조금 다름)</p>
+      <div class="note">
+        <i class="fa-solid fa-folder-open"></i>&nbsp;
+        푼 폴더 위치를 <strong>기억하세요.</strong> 실습 ③에서 <strong>이 폴더에 덮어씁니다.</strong>
+      </div>
     </div>
 
-  </div>
-
-  <div class="note">
-    <i class="fa-solid fa-link"></i>&nbsp;
-    도구 셋(연락처 검색기 · 현황자료검색 · 메신저도우미)이 <strong>엑셀 한 장으로 이어집니다.</strong>
   </div>
 
 </div>
